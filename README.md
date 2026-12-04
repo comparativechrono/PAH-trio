@@ -6,7 +6,7 @@ Exome sequencing data for the GM5 Bioinformatics course. Each folder holds one f
 |---|---|---|---|
 | `TRIO-B/` | A male proband and his parents | Coursework | In the folder |
 | `TRIO-C/` | A female proband and her parents | Coursework | In the folder |
-| `TRIO-D/` | A male proband and his parents | MDT simulation, Scrum D and Kanban D teams | The course's own |
+| `TRIO-D/` | A female proband and her parents | MDT simulation, Scrum D and Kanban D teams | The course's own |
 | `TRIO-E/` | A male proband and his parents | MDT simulation, Scrum E and Kanban E teams | The course's own |
 
 The data are for teaching. They are based on publicly available sequencing data from volunteers who consented to its open use, with changes made for this course, so they don't come from real patients. Use the course reference genome, `~/GM5_family/reference/GRCh38_GM5.fa`, with any family.
